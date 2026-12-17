@@ -64,6 +64,10 @@ Validated controller packets determine the vehicle's movement while synchronizin
 # Verification and Testing
 The system was validated through successive subsystem tests and a final full-system integration. Results confirmed successful Bluetooth communication, PWM-based motor control, audio playback, finite state machine transitions, and automatic vehicle lighting. Further testing verified checksum calculations, interrupt-driven data reception, playback feedback, and motor safety timeouts. All final integration and stability tests passed, demonstrating effective synchronization of vehicle movement, engine sounds, and lighting.
 
+https://youtu.be/QM2JBwqdDL8?is=9yHnF-boOW88y1t8
+Clip of the vehicle with an automated startup and idle controlled by the FSM. Brake lights and headlights appear after the startup.
+
+Movement clip could not be uploaded, I had no other camera but was able to live demo.
 # Conclusion
 The F1 themed robot successfully integrates bluetooth communication, PWM motor control, engine sound effects and different states, and vehicle lighting using the MSP432P401R MCU. The project carries out register level programming that are interrupt driven with a stable system design that is all interconnected with the FSM. Future improvments could include speed dependent sounds, an enclosure for the vehicle, and gradual acceleration.
 
